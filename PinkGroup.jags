@@ -1,0 +1,23 @@
+
+    model {
+    for (j in 1:26){
+    alpha[j] <-beta0 + beta2*Drainage[j] #+ beta3*Lat[j]  
+    for (i in 1:28){
+    y[i,j] ~ dbern(p.pres[i,j])
+    logit(p.pres[i,j])<-alpha[j] + beta5*year[i]+ beta4*begin[i,j]+ beta1*source[i]#+beta5*times[i,j]+ beta4*begin[i,j]+ beta1*source[i]
+    loglik[i,j] <- logdensity.bern(y[i,j], p.pres[i,j])
+    dev[i,j] <- -2*loglik[i,j]
+    
+    y.pred[i,j]~ dbern(p.pres[i,j])
+    loglik.pred[i,j] <- logdensity.bern(y.pred[i,j], p.pres[i,j])
+    dev.pred[i,j] <- -2*loglik.pred[i,j]
+    }
+    }
+    beta0 ~dnorm(0, .001)
+    beta1 ~dnorm(0, .001)
+    beta2 ~dnorm(0, .001)
+    beta3 ~dnorm(0, .001)
+    beta4 ~dnorm(0, .001)
+    beta5 ~dnorm(0, .001)
+    }  # end model
+    

@@ -1,0 +1,34 @@
+River,Drainage Area (km2),latitude (at mouth),Length (km),Source 1,Source 2,Include
+American River,5568,38.063333,192,https://en.wikipedia.org/wiki/American_River,,Y
+Battle Creek,950,38.063333,76,https://en.wikipedia.org/wiki/Battle_Creek_(California),,Y
+Big Creek,58,36.06955,25,https://esj-journals.onlinelibrary.wiley.com/doi/epdf/10.1007/s11284-011-0920-6,measured length and latitude on arcgis,Y
+Clear Creek,640,38.063333,61,https://en.wikipedia.org/wiki/Clear_Creek_(Sacramento_River_tributary),,Y
+Coyote Creek,830,37.457222,102.4,https://en.wikipedia.org/wiki/Coyote_Creek_%28Santa_Clara_County%29,,Y
+Elk River,150,40.7523,15,https://en.wikipedia.org/wiki/Elk_River_(California),https://caltrout.org/projects/elk-river-recovery-project,Y
+Feather River,16050,38.063333,117,https://en.wikipedia.org/wiki/Feather_River,,Y
+Freshwater Creek,92,40.7523,23,https://en.wikipedia.org/wiki/Freshwater_Creek,,Y
+Garcia River,370,38.954444,71,https://en.wikipedia.org/wiki/Garcia_River,,Y
+Guadalupe River,440,37.425833,23,https://en.wikipedia.org/wiki/Guadalupe_River_%28California%29,https://www.valleywater.org/learning-center/watersheds-santa-clara-valley,Y
+Jacoby Creek,45,40.7523,11,https://www.waterboards.ca.gov/water_issues/programs/tmdl/records/region_1/2003/ref1603.pdf,,Y
+Klamath River,40000,41.54694,414,https://en.wikipedia.org/wiki/Klamath_River,,Y
+Lagunitas Creek,270,38.08,39,https://en.wikipedia.org/wiki/Lagunitas_Creek,,Y
+Mad River,1290,40.941944,182,https://en.wikipedia.org/wiki/Mad_River_%28California%29,,Y
+Mill Creek,100,41.936111,19,https://www.researchgate.net/publication/312465082_Observations_of_Channel_Change_from_Constructed_Wood_Jams_on_a_Forested_Gravel-Bed_Stream,https://digitalcommons.humboldt.edu/cgi/viewcontent.cgi?article=1392&context=etd,Y
+Mokelumne River,5550,38.063333,153,,,Y
+Noyo River,290,39.427778,48,https://en.wikipedia.org/wiki/Noyo_River,"Also found report saying 295km^2, 55km length",Y
+Pescadero Creek,210,37.263889,42.8,https://en.wikipedia.org/wiki/Pescadero_Creek,,Y
+Prairie Creek,103,41.292222,14,https://en.wikipedia.org/wiki/Prairie_Creek_(California),https://www.humboldt.edu/sites/default/files/cuca/2024-08/pcsyn-rept1292016.pdf,Y
+Redwood Creek,730,41.292222,100,https://en.wikipedia.org/wiki/Redwood_Creek_%28Humboldt_County%29,,Y
+Russian River,3850,38.450556,185,https://en.wikipedia.org/wiki/Russian_River_%28California%29,,Y
+Sacramento River,69000,38.063333,640,https://en.wikipedia.org/wiki/Sacramento_River,,Y
+Salinas River,10800,36.749444,282,https://en.wikipedia.org/wiki/Salinas_River_%28California%29,,Y
+Salmon Creek,61,40.7523,21,https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://nrm.dfg.ca.gov/FileHandler.ashx%3FDocumentID%3D108745&ved=2ahUKEwiJ5duY2emJAxUul-4BHeeICfUQFnoECCwQAQ&usg=AOvVaw3Z-g6eQ0fUdVJ0_83zjqBZ,,Y
+San Joaquin River,40000,38.066667,589,https://en.wikipedia.org/wiki/San_Joaquin_River,,
+Scott Creek,190,37.041944,20,https://en.wikipedia.org/wiki/Scott_Creek_(Santa_Cruz_County),,Y
+Smith River,1860,41.936111,40,https://en.wikipedia.org/wiki/Smith_River_(California),,Y
+South Fork Noyo River,71,39.427778,41,https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://nrm.dfg.ca.gov/FileHandler.ashx%3FDocumentID%3D65607&ved=2ahUKEwi9yYrgnJ6LAxX1JTQIHZ2FJoAQFnoECDMQAQ&usg=AOvVaw0tz9QIs1F9pN5UZtQKTCg3,,Y
+South Fork Smith River,930,41.936111,70,https://en.wikipedia.org/wiki/Smith_River_%28California%29,couldn't find area of south fork but it is about half of the watershed so I halved the Smith River total drainage area,Y
+Stanislaus River,40000,38.066667,589,see San Joaquin,,Y
+Ten Mile River,310,39.552778,35,https://en.wikipedia.org/wiki/Ten_Mile_River_(California),,Y
+Tuolumne River,40000,38.066667,589,see San Joaquin,,Y
+Yuba River,3480,38.066667,160,https://en.wikipedia.org/wiki/Yuba_River,,Y
